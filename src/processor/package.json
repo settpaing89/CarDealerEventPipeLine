@@ -1,0 +1,10 @@
+{
+  "name": "keyloop-pipeline-processor",
+  "version": "1.0.0",
+  "description": "Processes SQS sale events and publishes enriched events to SNS",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@aws-sdk/client-sns": "^3.0.0"
+  }
+}

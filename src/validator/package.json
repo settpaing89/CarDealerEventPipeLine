@@ -1,0 +1,12 @@
+{
+  "name": "keyloop-pipeline-validator",
+  "version": "1.0.0",
+  "description": "Validates sale events from SNS and persists them to DynamoDB and S3",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/util-dynamodb": "^3.0.0"
+  }
+}

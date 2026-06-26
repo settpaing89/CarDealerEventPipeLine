@@ -1,0 +1,9 @@
+output "dashboard_url" {
+  description = "URL of the CloudWatch dashboard"
+  value       = "https://${var.aws_region}.console.aws.amazon.com/cloudwatch/home?region=${var.aws_region}#dashboards:name=${aws_cloudwatch_dashboard.this.dashboard_name}"
+}
+
+output "alarm_topic_arn" {
+  description = "ARN of the SNS topic alarms are published to"
+  value       = aws_sns_topic.alarms.arn
+}

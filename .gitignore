@@ -1,0 +1,9 @@
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfplan
+tfplan.out
+terraform/modules/lambda/builds/
+node_modules/
+.aws/
+.DS_Store
